@@ -1,0 +1,12 @@
+# Maven build output
+target/
+
+# Database credentials
+src/main/resources/db.properties
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
